@@ -10,7 +10,7 @@
 
 **Advanced ML-powered customer segmentation platform with beautiful visualizations**
 
-[Demo](#-live-demo) • [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [API](#-api-reference)
+ • [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [API](#-api-reference)
 
 </div>
 
@@ -44,7 +44,7 @@ Customer Segmentation Pro is a full-stack web application that leverages machine
 - **Error Handling**: Comprehensive validation and error messages
 - **CORS Enabled**: Cross-origin resource sharing support
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **React 18** - Modern UI library
