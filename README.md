@@ -18,11 +18,6 @@
 
 Customer Segmentation Pro is a full-stack web application that leverages machine learning algorithms to automatically segment your customer base into meaningful groups. Upload your customer data CSV file and instantly get actionable insights through interactive visualizations and detailed cluster analysis.
 
-###  Live Demo
-*Coming soon - Deploying to production*
-
-![Dashboard Preview](https://via.placeholder.com/800x400/6366f1/ffffff?text=Customer+Segmentation+Dashboard)
-
 ##  Features
 
 ###  Core Capabilities
